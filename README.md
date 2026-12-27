@@ -154,3 +154,60 @@ Rather than focusing only on API implementation, the project emphasizes concurre
 ## Disclaimer
 
 This project is intended for educational purposes. It is not a production-ready replacement for Amazon S3.
+
+only writing!
+
+1. user workflows explaination for non techinal people also should understand it.
+
+confirm the main workflows
+
+2. design overview
+
+how the user interacts with software and what really happend (now you can go techinal workflows)
+
+deep techinal
+
+reverse proxy
+
+row store vs cloumn store, index.
+
+includes each components of frontend ui/ux, frontend apis, backend, database, etc.
+
+3. each components in details
+
+componens interface. what is compute ? what does it output ?
+
+4. diagrams components communicate with each others.
+
+how client should not knows about leader/follower am conneting to node ?
+
+handling failover
+
+what we need ? components that manitain placement service cluster
+
+do I need dedicate components ?
+
+I get answer sounds like connect to cluster instead of hardcoded ip address
+
+statefull cluster
+
+options:
+client driver
+DNS
+loadbalancer
+service discovery
+
+what I want client dealwith statefull software without worry about who is leader or follower
+
+commonly how solving it. loadbalancer . service discovery provide the ip address then routing logic make tcp connection
+if it's is new else existing connection (service discovery not a load balancer)
+
+service discovery better for partitions problem.
+
+service discovery for replications statefully software can be over engineering
+
+next options loadbalancer + with health check , what loadbalancer make sure that leader not in follower group visa versa.
+
+go with loadbalancer + health check
+
+just forget about placement service replications
