@@ -14,6 +14,10 @@ Watch the project demonstration:
 
 [View Demo Video](./docs/demo.mp4)
 
+After Consistent Hashing Implemenations fetch data from different nodes
+
+[View Demo Video](./docs/after_consistent_hashing_implementation.mp4)
+
 ## Features
 
 - **Bucket Management** — Create buckets to organize stored objects.
