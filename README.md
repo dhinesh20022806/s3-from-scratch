@@ -4,7 +4,7 @@ A learning-oriented implementation of an S3-like object storage system built wit
 
 This project explores the engineering challenges behind object storage systems, including concurrent request processing, filesystem internals, object consistency, and storage architecture.
 
-**Current implementation: Single-machine object storage.**
+
 
 The primary focus is understanding how an object storage system works internally, from handling concurrent uploads to persisting object data on disk. Distributed storage capabilities are part of the future roadmap.
 
